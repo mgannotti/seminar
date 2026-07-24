@@ -1,0 +1,23 @@
+slug: 'seminar'
+title: 'Learning Seminar'
+summary: 'Continue a local curriculum with Socratic discussion, practical examples, quizzes, teach-back, and optional learning notes.'
+version: '1.0.0'
+public_safe: true
+type: skill
+preview: screenshots/preview.png
+
+author:
+  alias: 'mgann'
+  name: 'Michael Gannotti'
+  role: 'SE'
+  discipline: 'Principal Solution Engineer'
+  segment: 'HLS'
+  ou: 'US HLS STU AI Business Solutions'
+
+roles: ['All']
+purpose: ['enablement', 'productivity']
+personas: ['technical', 'champion']
+outputs: ['markdown']
+requires: ['SCOUT_SEMINAR_ROOT']
+tags: ['learning', 'seminar', 'socratic', 'curriculum', 'quiz']
+capabilities: ['reads-files', 'writes-files']
